@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+data/real/diffusiondb_metadata.parquet
+data/raw/
+data/processed/

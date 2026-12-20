@@ -1,0 +1,4 @@
+数据源,指标,值
+events,pay_success 事件数,282
+users,is_paid=1 用户数,282
+orders,订单数,279

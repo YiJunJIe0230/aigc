@@ -1,0 +1,24 @@
+检查项,对象,结果
+行数,users,6000
+行数,events,196338
+行数,orders,282
+重复行,users,0
+重复行,events,40
+重复行,orders,0
+缺失值,users.city,60
+缺失值,users.device,50
+缺失值,users.pay_date,5718
+缺失值,events.model,101809
+缺失值,events.style,101809
+缺失值,events.is_success,101809
+缺失值,events.duration_ms,101809
+缺失值,events.prompt_len,101809
+缺失值,events.prompt_text,101809
+缺失值,events.step,101809
+缺失值,events.guidance,101809
+时间下限,events.event_time,1970-01-01 08:00:00
+时间上限,events.event_time,2027-01-15 10:00:00
+事件类型异常,events.event_type,5
+孤儿事件,events,25
+孤儿订单,orders,0
+金额异常,orders,3
